@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+openai
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+pymupdf
+python-multipart
+pytest
+httpx
